@@ -11,9 +11,8 @@ The project follows industry-standard data engineering and analytics practices, 
 ### 1. Data Warehouse Development (Data Engineering)
 
 **Objective:** Build a modern SQL Server data warehouse to consolidate sales data from ERP and CRM systems into a unified analytical environment.
-https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fwww.analyticsvidhya.com%2Fblog%2F2021%2F07%2Fa-brief-introduction-to-data-warehouse%2F&ved=0CBYQjRxqFwoTCPj8wZvj_pgDFQAAAAAdAAAAABA4&opi=89978449 
-**Key Requirements:**
 
+-**Key Requirements:**
 - **Data Integration:** Import and consolidate data from ERP and CRM source systems using CSV files.
 - **Data Cleaning:** Identify and resolve missing values, duplicates, inconsistent formats, and data quality issues.
 - **ETL Development:** Extract, transform, and load data into structured warehouse tables.
