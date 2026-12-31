@@ -1,29 +1,44 @@
- 📊 DATA WAREHOUSE AND ANALYTICS PROJECT
+# Data Warehouse and Analytics Project
 
-Welcome to the "Data Warehouse and Analytics Project" repository!
-This project demonstrates a comprehensive data warehousing and analytics solution, from building a data warehouse to generating actionable insights. Designed as a portfolio project, it highlights industry best practices in data engineering and analytics.
+## Project Overview
 
-📌 Project Requirements
-Building the Data Warehouse (Data Engineering)
-Objective
+This project demonstrates the development of an end-to-end data warehousing and analytics solution using SQL Server. It focuses on integrating data from multiple business systems, improving data quality, building a structured analytical data model, and generating meaningful business insights to support data-driven decision-making.
 
-Develop a modern data warehouse using SQL Server to consolidate sales data, enabling analytical reporting and informed decision-making.
+The project follows industry-standard data engineering and analytics practices, covering data extraction, transformation, loading (ETL), data modelling, and SQL-based reporting.
 
-Specifications
+## Project Objectives
 
-Data Sources: Import data from two source systems (ERP and CRM) provided as CSV files.
+### 1. Data Warehouse Development (Data Engineering)
 
-Data Quality: Cleanse and resolve data quality issues prior to analysis.
+**Objective:** Build a modern SQL Server data warehouse to consolidate sales data from ERP and CRM systems into a unified analytical environment.
 
-Integration: Combine both sources into a single, user-friendly data model designed for analytical queries.
+**Key Requirements:**
 
-Scope: Focus on the latest dataset only; historization of data is not required.
+- **Data Integration:** Import and consolidate data from ERP and CRM source systems using CSV files.
+- **Data Cleaning:** Identify and resolve missing values, duplicates, inconsistent formats, and data quality issues.
+- **ETL Development:** Extract, transform, and load data into structured warehouse tables.
+- **Data Modelling:** Design an analytical data model using appropriate fact and dimension tables.
+- **Documentation:** Document the data architecture, data model, and transformation processes for technical and business stakeholders.
+- **Data Scope:** Focus on the latest available dataset without implementing historical data tracking.
 
-Documentation: Provide clear documentation of the data model to support both business stakeholders and analytics teams.
+### 2. Business Intelligence and Analytics (Data Analytics)
 
-BI: Analytics & Reporting (Data Analytics)
-Objective
+**Objective:** Develop SQL-based analytical solutions to identify business trends, evaluate performance, and generate actionable insights.
 
-Develop SQL-based analytics to deliver detailed insights into:
+**Key Analytical Areas:**
 
-Customer Behavior
+- **Customer Behaviour Analysis:** Analyse customer purchasing patterns, preferences, and engagement.
+- **Product Performance Analysis:** Identify top-performing products and product categories.
+- **Sales Analysis:** Evaluate revenue trends, sales performance, and business growth.
+- **Customer Segmentation:** Categorise customers based on purchasing behaviour and spending patterns.
+- **Business Performance:** Generate insights to support strategic planning and informed decision-making.
+
+## Technologies Used
+
+- SQL Server
+- SQL
+- CSV Data Sources
+- ETL
+- Data Cleaning and Transformation
+- Data Modelling
+- Data Analytics
